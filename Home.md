@@ -2,3 +2,5 @@
 # Welcome to the BizOne Accounting wiki!
 
 ### Please select a page from the right hand side menu to view the documentation
+
+To Login to our website please go to [BizOne Accounting](www.bizone.co.za)
