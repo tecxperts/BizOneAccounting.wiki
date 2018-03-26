@@ -1,6 +1,6 @@
 Select **Statements** from the Menu List on the right.
 
-
+![](https://bizone-data.nyc3.digitaloceanspaces.com/wiki-pics/gen-stat-1-1.png)
 
 Select the **Customer** from the Drop Down List
 
