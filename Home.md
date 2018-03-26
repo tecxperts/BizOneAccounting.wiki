@@ -1,1 +1,4 @@
-Welcome to the BizOneAccounting wiki!
+![](https://bizone-data.nyc3.digitaloceanspaces.com/wiki-pics/logo.png)
+# Welcome to the BizOne Accounting wiki!
+
+### Please select a page from the right hand side menu to view the documentation
