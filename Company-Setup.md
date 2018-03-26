@@ -36,9 +36,9 @@ Click on the **View Sample** Button and a sample invoice will be shown on a new 
 
 If you are not happy with the placement of your logo, then you can use the buttons below to move your logo around. The buttons are as follows:
 
-**Left / Right Value** – this will move your logo to the left or right in your document.
-**Up / Down Value** – this will move your logo to the up or down in your document.
-**Zoom Value** – this will make your logo bigger or smaller in your document.
+**Left / Right Value** – this will move your logo to the left or right in your document.  
+**Up / Down Value** – this will move your logo to the up or down in your document.  
+**Zoom Value** – this will make your logo bigger or smaller in your document.  
 
 Once you have changed a value, Generate and View the document again until you are happy. 
 If you wish to go back to the system default values, then press the **Reset Values** button
