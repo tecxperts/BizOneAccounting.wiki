@@ -1,1 +1,1 @@
-[Login to Bizone Accounting](http://www.bizone.co.za)
+[Login to Bizone Accounting](https://www.bizone.co.za/accounting/)
