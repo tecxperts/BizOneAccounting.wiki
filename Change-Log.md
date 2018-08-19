@@ -1,5 +1,16 @@
 # Latest Changes
 
+## 01 Aug 2018
+### Whats New!!
+
+* Redesigned the Expenses on the system
+* Added the Invoice number to the Credit Note description on Statements
+
+### Bug Fixes
+* Statement minor bug fixes
+
+***
+
 ## 29 March 2018
 ### Whats New!!
 
